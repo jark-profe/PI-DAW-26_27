@@ -45,7 +45,7 @@ El proyecto se divide en diferentes fases con hitos de entrega. A continuación,
       <td>10 Enero</td>
     </tr>
     <tr>
-      <td><strong>Entrega final Anteproyecto</strong></td>
+      <td><strong><a href="docs/ANTEPROYECTO.md">Entrega final Anteproyecto</a></strong></td>
       <td>17 Enero</td>
     </tr>
     <tr>
