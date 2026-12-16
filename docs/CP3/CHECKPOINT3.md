@@ -84,7 +84,13 @@ En este apartado se debe presentar el diseño visual estructural (*wireframes*) 
 
 ---
 
-### 4. Tecnologías elegidas para el proyecto
+### 4. Video-Demo usando el Prototipado
+
+Enlace a un vídeo donde se vea tu pantalla y uses tu voz para mostrar toda la funcionalidad de tu aplicación usando el prototipado de Figma que has realizado.
+
+---
+
+### 5. Tecnologías elegidas para el proyecto
 
 En este apartado se detallará y justificará el *stack* tecnológico seleccionado para desarrollar la aplicación, abarcando tanto la parte cliente como la parte servidor y herramientas auxiliares.
 
