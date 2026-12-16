@@ -38,11 +38,7 @@ El proyecto se divide en diferentes fases con hitos de entrega. A continuación,
     </tr>
     <tr>
       <td><strong><a href="docs/CP3/CHECKPOINT3.md">Checkpoint 3: Diseño</a></strong></td>
-      <td>13 Diciembre</td>
-    </tr>
-    <tr>
-      <td><strong><a href="docs/CP4/PoC.md">Checkpoint 4: PoC (Prueba de Concepto)</a></strong></td>
-      <td>10 Enero</td>
+      <td>18 Enero</td>
     </tr>
     <tr>
       <td><strong><a href="docs/ANTEPROYECTO.md">Entrega final Anteproyecto</a></strong></td>
